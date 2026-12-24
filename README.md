@@ -1,6 +1,6 @@
 # 《深海》
 
-[![GitHub: d2e2f2/DeepSea-Novel](https://img.shields.io/badge/GitHub-d2e2f2%2FDeepSea--Novel-181717?logo=github)](https://github.com/d2e2f2/DeepSea-Novel) [![License: LNAC-1.0](https://img.shields.io/badge/License-LNAC--1.0-B42318)](./LICENSE.md) [![Chapters: 14](https://img.shields.io/badge/Chapters-14-blue)](#reading)
+[![GitHub: d2e2f2/DeepSea-Novel](https://img.shields.io/badge/GitHub-d2e2f2%2FDeepSea--Novel-181717?logo=github)](https://github.com/d2e2f2/DeepSea-Novel) [![License: LNAC-1.0](https://img.shields.io/badge/License-LNAC--1.0-B42318)](./LICENSE.md) [![Chapters: 19](https://img.shields.io/badge/Chapters-19-blue)](#reading)
 
 d2e2f2 · 长篇硬科幻小说
 
@@ -37,5 +37,16 @@ d2e2f2 · 长篇硬科幻小说
 - [2-04 三千七百九十公里的雷霆](./02%20%E7%BB%87%E9%94%A6%E8%A3%82%E7%97%95/2-04%20%E4%B8%89%E5%8D%83%E4%B8%83%E7%99%BE%E4%B9%9D%E5%8D%81%E5%85%AC%E9%87%8C%E7%9A%84%E9%9B%B7%E9%9C%86.md)
 - [2-05 变形的银针](./02%20%E7%BB%87%E9%94%A6%E8%A3%82%E7%97%95/2-05%20%E5%8F%98%E5%BD%A2%E7%9A%84%E9%93%B6%E9%92%88.md)
 - [2-06 双边带迷雾与《天工考》](./02%20%E7%BB%87%E9%94%A6%E8%A3%82%E7%97%95/2-06%20%E5%8F%8C%E8%BE%B9%E5%B8%A6%E8%BF%B7%E9%9B%BE%E4%B8%8E%E3%80%8A%E5%A4%A9%E5%B7%A5%E8%80%83%E3%80%8B.md)
+
+</details>
+
+<details>
+<summary>第三卷 · 无形重海</summary>
+
+- [3-01 两百八十年的裂痕](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-01%20%E4%B8%A4%E7%99%BE%E5%85%AB%E5%8D%81%E5%B9%B4%E7%9A%84%E8%A3%82%E7%97%95.md)
+- [3-02 弯曲时空与不可思议的巨压](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-02%20%E5%BC%AF%E6%9B%B2%E6%97%B6%E7%A9%BA%E4%B8%8E%E4%B8%8D%E5%8F%AF%E6%80%9D%E8%AE%AE%E7%9A%84%E5%B7%A8%E5%8E%8B.md)
+- [3-03 二百五十八公里的共同谷底](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-03%20%E4%BA%8C%E7%99%BE%E4%BA%94%E5%8D%81%E5%85%AB%E5%85%AC%E9%87%8C%E7%9A%84%E5%85%B1%E5%90%8C%E8%B0%B7%E5%BA%95.md)
+- [3-04 被经典本轮淹没的一角秒](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-04%20%E8%A2%AB%E7%BB%8F%E5%85%B8%E6%9C%AC%E8%BD%AE%E6%B7%B9%E6%B2%A1%E7%9A%84%E4%B8%80%E8%A7%92%E7%A7%92.md)
+- [3-05 双匣封存与百年薪火](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-05%20%E5%8F%8C%E5%8C%A3%E5%B0%81%E5%AD%98%E4%B8%8E%E7%99%BE%E5%B9%B4%E8%96%AA%E7%81%AB.md)
 
 </details>
