@@ -1,6 +1,6 @@
 # 《深海》
 
-[![GitHub: d2e2f2/DeepSea-Novel](https://img.shields.io/badge/GitHub-d2e2f2%2FDeepSea--Novel-181717?logo=github)](https://github.com/d2e2f2/DeepSea-Novel) [![License: LNAC-1.0](https://img.shields.io/badge/License-LNAC--1.0-B42318)](./LICENSE.md) [![Chapters: 19](https://img.shields.io/badge/Chapters-19-blue)](#reading)
+[![GitHub: d2e2f2/DeepSea-Novel](https://img.shields.io/badge/GitHub-d2e2f2%2FDeepSea--Novel-181717?logo=github)](https://github.com/d2e2f2/DeepSea-Novel) [![License: LNAC-1.0](https://img.shields.io/badge/License-LNAC--1.0-B42318)](./LICENSE.md) [![Chapters: 25](https://img.shields.io/badge/Chapters-25-blue)](#reading)
 
 d2e2f2 · 长篇硬科幻小说
 
@@ -48,5 +48,17 @@ d2e2f2 · 长篇硬科幻小说
 - [3-03 二百五十八公里的共同谷底](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-03%20%E4%BA%8C%E7%99%BE%E4%BA%94%E5%8D%81%E5%85%AB%E5%85%AC%E9%87%8C%E7%9A%84%E5%85%B1%E5%90%8C%E8%B0%B7%E5%BA%95.md)
 - [3-04 被经典本轮淹没的一角秒](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-04%20%E8%A2%AB%E7%BB%8F%E5%85%B8%E6%9C%AC%E8%BD%AE%E6%B7%B9%E6%B2%A1%E7%9A%84%E4%B8%80%E8%A7%92%E7%A7%92.md)
 - [3-05 双匣封存与百年薪火](./03%20%E6%97%A0%E5%BD%A2%E9%87%8D%E6%B5%B7/3-05%20%E5%8F%8C%E5%8C%A3%E5%B0%81%E5%AD%98%E4%B8%8E%E7%99%BE%E5%B9%B4%E8%96%AA%E7%81%AB.md)
+
+</details>
+
+<details>
+<summary>第四卷 · 不归零的海</summary>
+
+- [4-01 冲过谷底的自由落体](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-01%20%E5%86%B2%E8%BF%87%E8%B0%B7%E5%BA%95%E7%9A%84%E8%87%AA%E7%94%B1%E8%90%BD%E4%BD%93.md)
+- [4-02 两万一千米处的无形铁砧](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-02%20%E4%B8%A4%E4%B8%87%E4%B8%80%E5%8D%83%E7%B1%B3%E5%A4%84%E7%9A%84%E6%97%A0%E5%BD%A2%E9%93%81%E7%A0%A7.md)
+- [4-03 六十七点一分钟的摇篮](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-03%20%E5%85%AD%E5%8D%81%E4%B8%83%E7%82%B9%E4%B8%80%E5%88%86%E9%92%9F%E7%9A%84%E6%91%87%E7%AF%AE.md)
+- [4-04 中轨光网与开启的乙匣](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-04%20%E4%B8%AD%E8%BD%A8%E5%85%89%E7%BD%91%E4%B8%8E%E5%BC%80%E5%90%AF%E7%9A%84%E4%B9%99%E5%8C%A3.md)
+- [4-05 一点三四倍标准差](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-05%20%E4%B8%80%E7%82%B9%E4%B8%89%E5%9B%9B%E5%80%8D%E6%A0%87%E5%87%86%E5%B7%AE.md)
+- [4-06 被划掉的两个字](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-06%20%E8%A2%AB%E5%88%92%E6%8E%89%E7%9A%84%E4%B8%A4%E4%B8%AA%E5%AD%97.md)
 
 </details>
