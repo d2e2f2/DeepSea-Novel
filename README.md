@@ -1,6 +1,6 @@
 # 《深海》
 
-[![GitHub: d2e2f2/DeepSea-Novel](https://img.shields.io/badge/GitHub-d2e2f2%2FDeepSea--Novel-181717?logo=github)](https://github.com/d2e2f2/DeepSea-Novel) [![License: LNAC-1.0](https://img.shields.io/badge/License-LNAC--1.0-B42318)](./LICENSE.md) [![Chapters: 25](https://img.shields.io/badge/Chapters-25-blue)](#reading)
+[![GitHub: d2e2f2/DeepSea-Novel](https://img.shields.io/badge/GitHub-d2e2f2%2FDeepSea--Novel-181717?logo=github)](https://github.com/d2e2f2/DeepSea-Novel) [![License: LNAC-1.0](https://img.shields.io/badge/License-LNAC--1.0-B42318)](./LICENSE.md) [![Chapters: 37](https://img.shields.io/badge/Chapters-37-blue)](#reading)
 
 d2e2f2 · 长篇硬科幻小说
 
@@ -58,7 +58,31 @@ d2e2f2 · 长篇硬科幻小说
 - [4-02 两万一千米处的无形铁砧](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-02%20%E4%B8%A4%E4%B8%87%E4%B8%80%E5%8D%83%E7%B1%B3%E5%A4%84%E7%9A%84%E6%97%A0%E5%BD%A2%E9%93%81%E7%A0%A7.md)
 - [4-03 六十七点一分钟的摇篮](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-03%20%E5%85%AD%E5%8D%81%E4%B8%83%E7%82%B9%E4%B8%80%E5%88%86%E9%92%9F%E7%9A%84%E6%91%87%E7%AF%AE.md)
 - [4-04 中轨光网与开启的乙匣](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-04%20%E4%B8%AD%E8%BD%A8%E5%85%89%E7%BD%91%E4%B8%8E%E5%BC%80%E5%90%AF%E7%9A%84%E4%B9%99%E5%8C%A3.md)
-- [4-05 一点三四倍标准差](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-05%20%E4%B8%80%E7%82%B9%E4%B8%89%E5%9B%9B%E5%80%8D%E6%A0%87%E5%87%86%E5%B7%AE.md)
+- [4-05 小年夜的四张表](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-05%20%E5%B0%8F%E5%B9%B4%E5%A4%9C%E7%9A%84%E5%9B%9B%E5%BC%A0%E8%A1%A8.md)
 - [4-06 被划掉的两个字](./04%20%E4%B8%8D%E5%BD%92%E9%9B%B6%E7%9A%84%E6%B5%B7/4-06%20%E8%A2%AB%E5%88%92%E6%8E%89%E7%9A%84%E4%B8%A4%E4%B8%AA%E5%AD%97.md)
+
+</details>
+
+<details>
+<summary>第五卷 · 倒悬巡航</summary>
+
+- [5-01 五十一秒坠环与微弯的银针](./05%20%E5%80%92%E6%82%AC%E5%B7%A1%E8%88%AA/5-01%20%E4%BA%94%E5%8D%81%E4%B8%80%E7%A7%92%E5%9D%A0%E7%8E%AF%E4%B8%8E%E5%BE%AE%E5%BC%AF%E7%9A%84%E9%93%B6%E9%92%88.md)
+- [5-02 重甲、铅盾与液态潜舵](./05%20%E5%80%92%E6%82%AC%E5%B7%A1%E8%88%AA/5-02%20%E9%87%8D%E7%94%B2%E3%80%81%E9%93%85%E7%9B%BE%E4%B8%8E%E6%B6%B2%E6%80%81%E6%BD%9C%E8%88%B5.md)
+- [5-03 三十公里狂飙走廊](./05%20%E5%80%92%E6%82%AC%E5%B7%A1%E8%88%AA/5-03%20%E4%B8%89%E5%8D%81%E5%85%AC%E9%87%8C%E7%8B%82%E9%A3%99%E8%B5%B0%E5%BB%8A.md)
+- [5-04 头顶故乡，脚踩深渊](./05%20%E5%80%92%E6%82%AC%E5%B7%A1%E8%88%AA/5-04%20%E5%A4%B4%E9%A1%B6%E6%95%85%E4%B9%A1%EF%BC%8C%E8%84%9A%E8%B8%A9%E6%B7%B1%E6%B8%8A.md)
+- [5-05 三百四十七米深潜](./05%20%E5%80%92%E6%82%AC%E5%B7%A1%E8%88%AA/5-05%20%E4%B8%89%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B8%83%E7%B1%B3%E6%B7%B1%E6%BD%9C.md)
+- [5-06 无骨神迹与分层权限](./05%20%E5%80%92%E6%82%AC%E5%B7%A1%E8%88%AA/5-06%20%E6%97%A0%E9%AA%A8%E7%A5%9E%E8%BF%B9%E4%B8%8E%E5%88%86%E5%B1%82%E6%9D%83%E9%99%90.md)
+
+</details>
+
+<details>
+<summary>第六卷 · 墙外之光</summary>
+
+- [6-01 两份封存的区间](./06%20%E5%A2%99%E5%A4%96%E4%B9%8B%E5%85%89/6-01%20%E4%B8%A4%E4%BB%BD%E5%B0%81%E5%AD%98%E7%9A%84%E5%8C%BA%E9%97%B4.md)
+- [6-02 只看一眼](./06%20%E5%A2%99%E5%A4%96%E4%B9%8B%E5%85%89/6-02%20%E5%8F%AA%E7%9C%8B%E4%B8%80%E7%9C%BC.md)
+- [6-03 琥珀方舟](./06%20%E5%A2%99%E5%A4%96%E4%B9%8B%E5%85%89/6-03%20%E7%90%A5%E7%8F%80%E6%96%B9%E8%88%9F.md)
+- [6-04 超期千年的灯塔](./06%20%E5%A2%99%E5%A4%96%E4%B9%8B%E5%85%89/6-04%20%E8%B6%85%E6%9C%9F%E5%8D%83%E5%B9%B4%E7%9A%84%E7%81%AF%E5%A1%94.md)
+- [6-05 向透明高墙叩门](./06%20%E5%A2%99%E5%A4%96%E4%B9%8B%E5%85%89/6-05%20%E5%90%91%E9%80%8F%E6%98%8E%E9%AB%98%E5%A2%99%E5%8F%A9%E9%97%A8.md)
+- [6-06 留白的第四栏](./06%20%E5%A2%99%E5%A4%96%E4%B9%8B%E5%85%89/6-06%20%E7%95%99%E7%99%BD%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%A0%8F.md)
 
 </details>
