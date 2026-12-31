@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#102c42">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="深海">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+<title>深海</title>
+<link rel="preload" href="./fonts/tide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./katex/math.css">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./phone.css">
+<script defer src="./book.js"></script>
+<script defer src="./pages.js"></script>
+<script defer src="./app.js"></script>
+<script defer src="./offline.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.4M3 12h.4M3 19h.4"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2.8-10-2v15c4-1 7-.5 10 1.5 3-2 6-2.5 10-1.5V4c-4-.8-8 0-10 2Zm0 0v14"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h17M14 5l7 7-7 7"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.3"/><path d="m16.1 16.1 5.2 5.2"/></symbol>
+  <symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M12 11v5.5M12 7.5v.2"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><path d="M9 4H4v5m16 0V4h-5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="i-skip" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+</svg>
+<main>
+<section id="home">
+ <img class="cover" fetchpriority="high" width="941" height="1672" src="./art/cover.png" alt="两艘红帆测量船驶向薄云中的断锚孤礁">
+ <div class="titleblock">
+  <p class="kicker">长篇硬科幻小说</p>
+  <h1>深海</h1>
+  <p class="byline">d2e2f2 <span>著</span></p>
+ </div>
+ <div class="home-controls">
+  <p id="where" hidden></p>
+  <button id="start"><span>开始阅读</span><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+  <button type="button" id="offline" data-state="idle" aria-live="polite" aria-atomic="true" aria-describedby="offline-error">
+   <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M5 20h14"/></svg>
+   <span>保存全书到本机 · 约 130 MB</span>
+  </button>
+  <p id="offline-error" role="alert" hidden></p>
+  <nav aria-label="全书">
+   <button data-open="contents"><svg aria-hidden="true"><use href="#i-list"/></svg>目录</button>
+   <button data-open="marks"><svg aria-hidden="true"><use href="#i-bookmark"/></svg>书签</button>
+   <button data-open="about"><svg aria-hidden="true"><use href="#i-about"/></svg>关于</button>
+  </nav>
+ </div>
+</section>
+<section id="reader" hidden>
+ <div id="paper" tabindex="0" aria-label="章节正文">
+  <article id="chapter">
+   <header class="heading">
+    <p id="chapter-number" class="kicker"></p>
+    <h1 tabindex="-1" id="chapter-title"></h1>
+   </header>
+   <div id="blocks"></div>
+   <nav id="turns" aria-label="切换章节">
+    <button id="prev"><svg aria-hidden="true"><use href="#i-back"/></svg>上一章</button>
+    <button id="next">下一章<svg aria-hidden="true"><use href="#i-skip"/></svg></button>
+   </nav>
+  </article>
+ </div>
+ <header class="bar" id="topbar">
+  <button aria-label="返回封面" id="tohome" class="icon"><svg aria-hidden="true"><use href="#i-back"/></svg></button>
+  <button id="running" data-open="contents"></button>
+  <button id="search-book" data-open="search" aria-label="搜索全书" class="icon"><svg aria-hidden="true"><use href="#i-find"/></svg></button>
+  <button aria-label="添加书签" id="mark" class="icon" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bookmark"/></svg></button>
+ </header>
+ <footer class="bar" id="tools">
+  <button class="with-label" id="library" data-open="contents"><svg aria-hidden="true"><use href="#i-list"/></svg>目录</button>
+  <label class="range"><span class="sr">本章进度</span><input id="progress" type="range" min="0" max="1000" step="1" value="0"></label>
+  <output id="pct" for="progress" aria-live="off">0%</output>
+  <button class="icon type-icon" data-open="settings" aria-label="阅读设置">Aa</button>
+ </footer>
+ <div id="slim" aria-hidden="true"></div>
+</section>
+</main>
+<dialog id="panel" aria-labelledby="panel-title" closedby="any">
+ <header><h1 id="panel-title"></h1><button id="panel-search" class="icon" aria-label="搜索全书"><svg aria-hidden="true"><use href="#i-find"/></svg></button><button id="panel-close" class="icon" aria-label="关闭" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+ <nav id="switcher" aria-label="章节与书签" hidden><button data-pane="contents">目录</button><button data-pane="marks">书签</button></nav>
+ <div id="findbox" hidden><label><svg aria-hidden="true"><use href="#i-find"/></svg><span class="sr">搜索全书</span><input id="query" type="search" autocomplete="off" placeholder="输入人名、地名或原文" maxlength="64" enterkeyhint="search"></label><div id="hits" role="status"></div></div>
+ <div id="inside" tabindex="-1"></div>
+</dialog>
+<dialog id="light" aria-label="插图">
+ <div id="canvas"><img id="plate" alt="" draggable="false"></div>
+ <button class="icon" aria-label="关闭插图" id="closeArt" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+ <div id="pic-caption"></div>
+</dialog>
+<div id="toast" role="status" aria-atomic="true"></div>
+</body>
+</html>

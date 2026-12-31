@@ -1,0 +1,109 @@
+/* The book shares its typesetting with the offline Android edition. */
+:root{
+ --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+ --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);
+ --screen:100vh
+}
+@supports(height:100dvh){:root{--screen:100dvh}}
+html:has(#home:not([hidden])){background:#102c42}
+#home{padding-top:var(--safe-t);padding-bottom:var(--safe-b);padding-right:var(--safe-r);padding-left:var(--safe-l)}
+#home .home-controls{gap:clamp(2px,.8vh,9px);padding-bottom:clamp(5px,1.8vh,20px)}
+#home:after{background:linear-gradient(180deg,#06192c33,transparent 37%,transparent 57%,#061b2b5c 69%,#071e31e8 89%,#071b2b)}
+#offline{
+ min-height:44px;max-width:100%;padding:5px 10px;gap:7px;
+ font:500 .89rem/1.42 system-ui,sans-serif;letter-spacing:.025em;font-variant-numeric:tabular-nums;
+ color:#ffebc4;text-shadow:0 1px 3px #081921
+}
+#offline svg{width:17px;height:17px;stroke-width:1.75}
+#offline:disabled{opacity:1}
+#offline[data-state=ready]{color:#d5ede3}
+#offline[data-state=saving]{color:#fff7e7}
+#offline[data-state=unavailable]{white-space:normal;text-wrap:balance;line-height:1.45}
+#offline span{min-width:0}
+#offline-error{font:400 .81rem/1.45 system-ui,sans-serif;color:#fff7e7;text-wrap:balance}
+#reader{inset:var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l)}
+#reader.paged{--leaf:calc(var(--screen) - var(--safe-t) - var(--safe-b) - var(--top) - var(--bottom) - 28px)}
+#reader .bar{-webkit-backdrop-filter:blur(12px)}
+#toast{bottom:calc(var(--safe-b) + var(--bottom) + 22px);max-width:95%;white-space:normal}
+#panel{max-height:calc(var(--screen) - var(--safe-t) - 10px);padding-bottom:var(--safe-b);max-width:calc(100% - var(--safe-l) - var(--safe-r))}
+#panel[open]:not(.settings){height:min(calc(var(--screen) - var(--safe-t) - 10px),86vh)}
+#inside{scroll-padding-bottom:calc(var(--safe-b) + 10px)}
+#closeArt{top:calc(var(--safe-t) + 10px);right:calc(var(--safe-r) + 10px)}
+#pic-caption{bottom:calc(var(--safe-b) + 16px)}
+#plate{max-width:calc(var(--screen)*1.5)}
+#light.zoom #plate{max-width:calc(var(--screen)*3)}
+@media(orientation:portrait) and (max-aspect-ratio:2/3){
+ #home .cover{
+  bottom:auto;height:93%;
+  -webkit-mask-image:linear-gradient(#000 81%,transparent);
+  mask-image:linear-gradient(#000 81%,transparent)
+ }
+ #home .titleblock{padding-top:clamp(20px,calc(7.4vh - var(--safe-t)*.7),80px)}
+ #home .titleblock h1{margin-block:1.2vh .8vh}
+}
+@media(orientation:landscape){
+ #home{padding-left:calc(var(--safe-l) + 3vw);gap:clamp(8px,3vh,24px)}
+ #home:after{background:linear-gradient(90deg,#0e2a3f 0%,#0e2a3f 35%,#0e2a3fa3 48%,transparent 75%)}
+ #home .home-controls,#home .titleblock{width:min(41vw,416px)}
+ #home .home-controls{gap:0;padding-bottom:0}
+ #home nav{gap:0}
+ #home nav button{min-width:44px;padding:0 4px}
+}
+@media(max-height:400px) and (orientation:landscape){
+ #home{justify-content:safe center;gap:4px}
+ #home .titleblock{padding:0}
+ #home .titleblock h1{margin:.4vh 0;font-size:clamp(29px,12.5vh,50px)}
+ #home .kicker,#home .byline{font-size:12px}
+ #home #where{padding:0;font-size:12px}
+ #home #start{height:44px}
+ #offline{font-size:.8rem;padding-block:0}
+}
+@media(max-width:355px){
+ #home .home-controls{width:91%}
+ #home .titleblock{padding-top:clamp(16px,calc(5vh - var(--safe-t)*.65),36px)}
+ #home nav button{padding-inline:7px}
+}
+@media(max-height:450px){
+ #reader.paged{--leaf:calc(var(--screen) - var(--safe-t) - var(--safe-b) - 108px)}
+}
+
+/* Keep the cover and toolbars usable with browser chrome and large text. */
+#home button,#home .home-controls{flex-shrink:0}
+#home nav{flex-wrap:wrap}
+#running{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#panel .install-tip{overflow-wrap:anywhere}
+#progress::-moz-range-track{background:var(--line);height:3px}
+#progress::-moz-range-progress{background:var(--accent);height:3px}
+#progress::-moz-range-thumb{background:var(--accent);width:15px;height:15px;border:none;border-radius:50%}
+@media(max-width:320px){
+ #home nav button{padding-inline:4px;gap:3px}
+ #home .home-controls{width:95%}
+ #topbar .icon{width:44px;height:44px}
+ #tools{padding-inline:5px}
+ #panel #inside{padding-inline:14px}
+}
+@media(orientation:landscape) and (max-height:330px){
+ #home{justify-content:flex-start}
+ #home .home-controls,#home .titleblock{width:min(47vw,416px)}
+ #home nav button{font-size:12px}
+}
+@supports not (inset:0){
+ #home,#paper{top:0;bottom:0;left:0;right:0}
+ #reader{top:var(--safe-t);bottom:var(--safe-b);left:var(--safe-l);right:var(--safe-r)}
+ #reader.paged #paper{top:calc(var(--top) + 14px);bottom:calc(var(--bottom) + 14px)}
+ #home .cover,#home:after{left:0;top:0}
+ @media(orientation:landscape){#home .cover{right:0;left:auto}}
+ @media(max-height:450px){#reader.paged #paper{top:54px;bottom:54px}}
+}
+@supports not (width:clamp(1px,2px,3px)){
+ #home .titleblock h1{font:normal 12vh/1.18 Tide,var(--font)}
+ #home .home-controls,#home nav,#start{width:90%;max-width:340px}
+ #chapter{padding:88px 22px 86px}
+ #reader.paged{--sides:44px}
+ .bar{padding:0 9px}
+}
+/* The fallback is only enabled on engines without native modal dialogs. */
+.basic-dialog dialog:not([open]){display:none}
+.basic-dialog dialog[open]{position:fixed;left:0;right:0;bottom:0;z-index:10}
+.basic-dialog #light[open]{display:block;top:0;z-index:11}
+.basic-dialog #modal-shade{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(2,15,25,.52);z-index:9;touch-action:none}
