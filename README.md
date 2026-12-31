@@ -12,7 +12,7 @@ d2e2f2 · 长篇硬科幻小说
 
 <a name="reading"></a>
 
-**[从第一章读起](./01%20%E5%B1%B1%E5%B7%85%E4%B9%8B%E9%92%9F/1-01%20%E9%93%9C%E9%92%B1%E5%8E%9A%E7%9A%84%E6%AD%BB%E7%BD%AA.md)** · [作品许可](./LICENSE.md)
+**[从第一章读起](./01%20%E5%B1%B1%E5%B7%85%E4%B9%8B%E9%92%9F/1-01%20%E9%93%9C%E9%92%B1%E5%8E%9A%E7%9A%84%E6%AD%BB%E7%BD%AA.md)** · [网页阅读](https://d2e2f2.github.io/DeepSea-Novel/) · [安卓下载](https://github.com/d2e2f2/DeepSea-Novel/releases/download/android-v0.3.1/DeepSea-0.3.1.apk) · [作品许可](./LICENSE.md)
 
 <details>
 <summary>第一卷 · 山巅之钟</summary>
